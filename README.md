@@ -10,5 +10,5 @@ To learn more about EOLANG and 𝜑-calculus you can check this out:
 
 See my Object Thinking #8 [presentation](https://www.youtube.com/watch?v=UvgqYHaF6LU) about Unconditional OOP (in Russian)
 
-Also since 2024 I am the organizer of the annual open source project festival called [KaiCode](https://www.kaicode.org).
+Also since 2024 I am the organizer and jury of the annual open source project festival called [KaiCode](https://www.kaicode.org).
 Feel free to submit your project next year.
